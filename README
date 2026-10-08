@@ -1,0 +1,64 @@
+# Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw
+
+Simultaneous thalamic local field potentials (LFPs) from bilateral DBS leads (targeting the ventral intermediate thalamus
+(VIM) and/or the posterior subthalamic area / zona incerta), scalp EEG, EMG and tri-axial hand accelerometry from people with
+essential tremor, recorded while the DBS leads were externalised 1-6 days after implantation. Participants held a
+tremor-provoking posture (both arms raised to shoulder level with flexed elbows, fingers of both hands pointing to the centre,
+sitting) in blocks of about 20-30 s alternating with rest, once with DBS off and once with continuous DBS on.
+
+## Source
+- Dataset: He S, Tan H. "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and
+  DBS-ON conditions". University of Oxford (MRC Brain Network Dynamics Unit), 2025. doi:10.60964/bndu-kshc-a492.
+  Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), as stated on the record page, on the
+  download form and in the README inside the zip ("CC BY-SA 4"). This repackaging is distributed under the same licence.
+- First published in: He S, West TO, Plazas FR, Wehmeyer L, Pogosyan A, Deli A, Wiest C, Herz DM, Simpson TG, Andrade P,
+  Baig F, Hart MG, Morgante F, FitzGerald JJ, Barbe MT, Visser-Vandewalle V, Green AL, Pereira EA, Cagnan H, Tan H.
+  Cortico-thalamic tremor circuits and their associations with deep brain stimulation effects in essential tremor.
+  Brain. 2025;148(6):2093-2107. doi:10.1093/brain/awae387 (PMC12129747).
+- Funding: Medical Research Council (MC_UU_00003/2, MR/R020418/1, MR/X023141/1); National Institute for Health Research
+  Oxford Biomedical Research Centre; Guarantors of Brain.
+
+## Contents
+- 12 participants (`sub-<folder>` = release folders 0001, 0003, 0004, 0005, 0006, 0007, 0009, 0011, 0012, 0013, 0014, 0015), 24 continuous recordings,
+  2.92 h in total (about 3-12 min each). The paper recorded 15 participants; the release shares raw data for 12. For
+  folders 0002, 0008 and 0010 it only has 2-s epochs (`ftData_*.mat`, processed), which are not included here.
+- `task-posture_acq-dbs<off|on>`: release files `Posture_off.mat` / `Posture_on.mat`.
+- Channels: every recorded channel of the release `.mat` files, names as recorded, values unchanged (float32), units from
+  the Spike2 channel headers (`n/a` where the header has none). Types: `DBS` = thalamic LFP (names `L<k>`/`R<k>` = single
+  contact k of the left/right lead; `L<j><k>` = bipolar pair j-k), `EEG`, `EMG`, `ACCEL` (`Acl*`/`Acr*` = left/right hand
+  accelerometer x/y/z), `REF` (`CREF`, TMSi Saga common reference), `MISC` (force channels FrcL/FrcR and the online
+  processing / stimulation-control channels of the recording set-up such as F_*, S_*, Amp*, Am*, Rs*, which the release does
+  not describe). Duplicate channel names in a recording get a suffix `_2`. All-zero channels are marked `bad`.
+- Amplifiers: TMSi Porti at 2048 Hz (bipolar LFP recording) or TMSi Saga at 4096 Hz (monopolar LFP against the common
+  reference), as in He et al. 2025.
+- `events.tsv`: the Spike2 `Marker` channel as recorded (2 = start, 3 = end of a posture-holding block per the release
+  README; codes 0 and 1 are also present and not described) and derived `posture_hold` blocks.
+- `sourcedata/bndu-cortico-thalamo-tremor/<folder>/`: the release's raw originals, `Posture_<off|on>.smr` (Spike2) and
+  `Posture_<off|on>.mat`, plus `deltaT2.txt` (channels and tremor frequency the authors used per participant),
+  `fileName_*.txt` and the release README. They are privacy-scrubbed copies (see below); the signal data are unchanged.
+- Not included (available from the source): processed tables and epochs (`ftData_*.mat`, `Code/tableIndividualChannel.mat`)
+  and the MATLAB code.
+
+## Localisation
+The release has no contact coordinates or anatomical labels. `electrodes.tsv` lists the LFP channels per participant with
+x, y, z = n/a, the hemisphere from the channel name and the stated DBS target (He et al. 2025 Table 1: VIM-PSA at St George's,
+VIM at Oxford and Cologne; leads Abbott Infinity, Boston Scientific and Medtronic SenSight).
+
+## Participants
+The release folder numbering is not the patient numbering of He et al. 2025, so clinical details cannot be attached by
+number. He et al. 2025 state that their patients 1-7 and 12 were published in He et al. 2021 (Mov Disord 36(4):863), whose
+data are the MRC BNDU dataset doi:10.5287/bodleian:ZVNyvrw7R (participants ET1-ET8). Seven folders contain posture
+recordings that are identical to posture recordings of that dataset (same number of samples, zero-lag correlation of the
+1 Hz high-passed LFP up to 0.998): 0003 = ET2, 0005 = ET3, 0004 = ET4 (off recording only), 0015 = ET5, 0014 = ET6,
+0012 = ET7, 0006 = ET8. For these, `participants.tsv` gives sex and age from He et al. 2021 Table 1. The other folders have
+`n/a`. Group level (He et al. 2025): 15 patients, mean age 69.1 +/- 7.3 years, six female.
+
+## Overlap with other datasets
+The MRC BNDU dataset doi:10.5287/bodleian:ZVNyvrw7R (separate NEMAR derivative dataset) contains the 1 Hz high-passed LFP
+(LFP only) of 13 of the posture recordings included here, plus pegboard and pouring recordings that are not in this dataset.
+
+## Privacy
+The `.mat` files stored the original file path in `SmrData.FileName` (folder names with hospital study codes, file names with
+dates and initials); in the copies under sourcedata it is replaced by the plain file name (`Posture_off.smr`, padded). The MAT
+header creation date and the Spike2 header recording date have the day set to 01; the Spike2 file comment "Data and Time Of
+Rec." has day and month masked (`00/00/<year>`). No names were found. BIDS files carry no dates.

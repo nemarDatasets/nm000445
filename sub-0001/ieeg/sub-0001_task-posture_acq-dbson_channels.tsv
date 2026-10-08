@@ -1,0 +1,28 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Fcz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Fcz
+Cz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Cz
+F3	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position F3
+F4	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position F4
+C3	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C3
+C4	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C4
+Cp3	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Cp3
+Cp4	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Cp4
+L0	DBS	µV	n/a	n/a	2048.0	n/a	left	good	n/a	left thalamic DBS lead, contact 0 (channel name as recorded)
+L2	DBS	µV	n/a	n/a	2048.0	n/a	left	good	n/a	left thalamic DBS lead, contact 2 (channel name as recorded)
+L3	DBS	µV	n/a	n/a	2048.0	n/a	left	good	n/a	left thalamic DBS lead, contact 3 (channel name as recorded)
+R0	DBS	µV	n/a	n/a	2048.0	n/a	right	good	n/a	right thalamic DBS lead, contact 0 (channel name as recorded)
+R1	DBS	µV	n/a	n/a	2048.0	n/a	right	good	n/a	right thalamic DBS lead, contact 1 (channel name as recorded)
+R2	DBS	µV	n/a	n/a	2048.0	n/a	right	good	n/a	right thalamic DBS lead, contact 2 (channel name as recorded)
+R3	DBS	µV	n/a	n/a	2048.0	n/a	right	good	n/a	right thalamic DBS lead, contact 3 (channel name as recorded)
+L02	DBS	µV	n/a	n/a	2048.0	bipolar	left	good	n/a	left thalamic DBS lead, bipolar contacts 0-2 (channel name as recorded)
+R02	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 0-2 (channel name as recorded)
+R13	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 1-3 (channel name as recorded)
+FIDL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+FLBL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+FIDR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+FLBR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+FrcL	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	recorded channel FrcL (name as recorded; not described in the release)
+FrcR	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	recorded channel FrcR (name as recorded; not described in the release)

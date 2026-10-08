@@ -1,0 +1,23 @@
+{
+  "TaskName": "posture",
+  "TaskDescription": "Tremor-provoking posture (both arms raised to shoulder level, elbows flexed, fingers pointing to the centre, sitting) held for ~20-30 s per block, alternating with rest, 6-10 blocks; DBS OFF (release README; He et al. 2025)",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "iEEGReference": "TMSi Porti: thalamic LFPs recorded in differential bipolar mode (channels named with two contact digits, e.g. L02); single-digit channels are single contacts against the amplifier reference (He et al. 2025)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "bilateral DBS leads targeting VIM thalamus and/or PSA/ZI (He et al. 2025)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 398.819336,
+  "DBSChannelCount": 12,
+  "EEGChannelCount": 8,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 5,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "ElectricalStimulation": false,
+  "ElectricalStimulationParameters": "DBS-OFF. He et al. 2025: continuous monopolar stimulation, 130 Hz, 60 us pulse width, 20 us interphase gap; bilateral except patients 1, 2 and 14 (unilateral)"
+}

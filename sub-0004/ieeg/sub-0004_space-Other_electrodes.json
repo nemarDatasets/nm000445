@@ -1,0 +1,9 @@
+{
+  "SpatialReference": "none: no electrode coordinates are included in the source release (x, y, z = n/a)",
+  "hemisphere": {
+    "Description": "from the channel name (L/R)"
+  },
+  "region_stated": {
+    "Description": "DBS target stated in He et al. 2025 Table 1 (VIM-PSA for St George's patients, VIM for Oxford/Cologne)"
+  }
+}

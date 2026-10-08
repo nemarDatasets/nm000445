@@ -1,0 +1,40 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+CREF	REF	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (all values 0) in the release	amplifier common reference channel (TMSi Saga)
+C3	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C3
+Cz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Cz
+C4	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C4
+CPz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position CPz
+P7	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P7
+P3	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P3
+Pz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Pz
+P4	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P4
+P8	EEG	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (all values 0) in the release	scalp EEG, 10-20 position P8
+O1	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position O1
+Oz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Oz
+O2	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position O2
+F3	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position F3
+Fz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Fz
+F4	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position F4
+L1	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 1 (channel name as recorded)
+L2	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 2 (channel name as recorded)
+L3	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 3 (channel name as recorded)
+L4	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 4 (channel name as recorded)
+L5	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 5 (channel name as recorded)
+L6	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 6 (channel name as recorded)
+L7	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 7 (channel name as recorded)
+L8	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	left	good	n/a	left thalamic DBS lead, contact 8 (channel name as recorded)
+R1	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 1 (channel name as recorded)
+R2	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 2 (channel name as recorded)
+R3	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 3 (channel name as recorded)
+R4	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 4 (channel name as recorded)
+R5	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 5 (channel name as recorded)
+R6	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 6 (channel name as recorded)
+R7	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 7 (channel name as recorded)
+R8	DBS	µV	n/a	n/a	4096.0	amplifier common reference (TMSi Saga, monopolar recording)	right	good	n/a	right thalamic DBS lead, contact 8 (channel name as recorded)
+LExt	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+LFle	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+RExt	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+RFle	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+Aclx	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z

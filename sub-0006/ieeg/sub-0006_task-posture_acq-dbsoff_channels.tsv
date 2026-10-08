@@ -1,0 +1,23 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Fz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Fz
+FCz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position FCz
+Cz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Cz
+Oz	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Oz
+C3	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C3
+C4	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position C4
+CP3	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position CP3
+CP4	EEG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position CP4
+L13	DBS	µV	n/a	n/a	2048.0	bipolar	left	good	n/a	left thalamic DBS lead, bipolar contacts 1-3 (channel name as recorded)
+L34	DBS	µV	n/a	n/a	2048.0	bipolar	left	good	n/a	left thalamic DBS lead, bipolar contacts 3-4 (channel name as recorded)
+L45	DBS	µV	n/a	n/a	2048.0	bipolar	left	good	n/a	left thalamic DBS lead, bipolar contacts 4-5 (channel name as recorded)
+R13	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 1-3 (channel name as recorded)
+R34	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 3-4 (channel name as recorded)
+R45	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 4-5 (channel name as recorded)
+EMGL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+EMGR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
+Aclx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
+Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z

@@ -1,0 +1,18 @@
+{
+  "trial_type": {
+    "Description": "Spike2 'Marker' channel codes as recorded, and derived blocks",
+    "Levels": {
+      "posture_start": "marker 2: start of a posture-holding block (release README)",
+      "posture_end": "marker 3: end of a posture-holding block (release README)",
+      "marker_0": "marker 0 (not described in the release)",
+      "marker_1": "marker 1 (not described in the release)",
+      "posture_hold": "derived: from a marker 2 to the next marker 3 (duration = block length)"
+    }
+  },
+  "value": {
+    "Description": "marker code as recorded (n/a for derived posture_hold rows)"
+  },
+  "sample": {
+    "Description": "onset x sampling frequency, rounded (0-based)"
+  }
+}
