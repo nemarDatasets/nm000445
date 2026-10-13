@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Bilateral thalamic LFP, EEG, EMG and hand tremor in essential tremor during posture holding, DBS off and on (He, Tan; MRC BNDU; raw)",
+  "description": "Simultaneous bilateral thalamic local field potentials (LFPs) from externalised DBS leads, scalp EEG, EMG and tri-axial hand accelerometry were recorded from 12 people with essential tremor 1-6 days after electrode implantation. Participants held a tremor-provoking posture in blocks alternating with rest, once with DBS off and once with continuous DBS on. The dataset yields 24 continuous recordings (about 2.9 h) and supports investigation of cortico-thalamic tremor circuits and the effects of deep brain stimulation.",
+  "methods_description": "Recordings were made with TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP against a common reference) amplifiers while DBS leads were externalised. Participants sat with both arms raised to shoulder level and elbows flexed, holding the posture for about 20-30 s blocks alternating with rest. Spike2 recordings were repackaged to BrainVision format with markers converted to events.tsv.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Shenghong He": {
       "orcid": "0000-0002-5269-1902"
@@ -9,6 +14,37 @@
       "orcid": "0000-0001-8038-3029"
     }
   },
+  "keywords": [
+    {
+      "term": "Essential Tremor",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Thalamus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "tremor"
+    },
+    {
+      "term": "accelerometry"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.60964/bndu-kshc-a492",
@@ -61,60 +97,26 @@
       "award_number": "MR/X023141/1"
     }
   ],
-  "title": "Bilateral thalamic LFP, EEG, EMG and hand tremor in essential tremor during posture holding, DBS off and on (He, Tan; MRC BNDU; raw)",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "8.87 GB (97 files)"
+    "9.71 GB (127 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
     ".mat",
+    ".md",
     ".py",
     ".smr",
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Simultaneous bilateral thalamic local field potentials, scalp EEG, EMG and tri-axial hand accelerometry recorded from people with essential tremor while DBS leads were externalised 1-6 days after implantation. Participants held a tremor-provoking posture in blocks alternating with rest, once with DBS off and once with continuous DBS on. The dataset comprises 24 continuous recordings from 12 participants (about 2.9 h) and supports study of cortico-thalamic tremor circuits and DBS effects.",
-  "methods_description": "Thalamic LFPs were recorded from bilateral DBS leads (VIM and/or posterior subthalamic area) with TMSi Porti (2048 Hz, bipolar) or TMSi Saga (4096 Hz, monopolar) amplifiers, together with scalp EEG, EMG and hand accelerometry. Participants sat with both arms raised in a tremor-provoking posture in blocks of about 20-30 s alternating with rest, under DBS off and DBS on conditions. Original Spike2 exports were repackaged to BrainVision format with unchanged values.",
-  "keywords": [
-    {
-      "term": "Essential Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Thalamus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "tremor"
-    },
-    {
-      "term": "EEG"
-    }
-  ],
-  "source_hash": "fc68286994c3abccce7ad1c07d6f1f95385fde6135dac4389f28e386e0aecdf1"
+  "source_hash": "f672ffcc70eeb5515e89245625f1f970e46f435fd378a7a839958044d78643bc"
 }
