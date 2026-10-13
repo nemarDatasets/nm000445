@@ -15,6 +15,9 @@
     "National Institute for Health Research Oxford Biomedical Research Centre",
     "Guarantors of Brain"
   ],
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.60964/bndu-kshc-a492",
     "https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs",

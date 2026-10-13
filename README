@@ -62,3 +62,9 @@ The `.mat` files stored the original file path in `SmrData.FileName` (folder nam
 dates and initials); in the copies under sourcedata it is replaced by the plain file name (`Posture_off.smr`, padded). The MAT
 header creation date and the Spike2 header recording date have the day set to 01; the Spike2 file comment "Data and Time Of
 Rec." has day and month masked (`00/00/<year>`). No names were found. BIDS files carry no dates.
+
+## Ethics
+
+The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki.
+
+Source (verbatim, Materials and methods, Human subjects and experimental protocol): He S et al. (2025), Cortico-thalamic tremor circuits and their associations with deep brain stimulation effects in essential tremor, Brain, doi:10.1093/brain/awae387 (PMC12129747; the paper cited by the source README.txt as First published in). Scope note: the paper studied 15 participants; the source release shares raw data for 12 of them (source README: raw data were shared for 12 participants, while data for the remaining three were not shared due to ethical considerations). This NEMAR dataset redistributes the 12 shared participants (24 posture recordings).
