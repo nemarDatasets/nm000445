@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "He-2025-cortico-10.1093/brain/awae387",
-  "description": "Simultaneous bilateral thalamic local field potentials (LFPs), scalp EEG, EMG and hand accelerometry recorded from 12 people with essential tremor while their DBS leads were externalised 1-6 days after implantation. Participants held a tremor-provoking posture alternating with rest, once with DBS off and once with continuous DBS on. The data support the study of cortico-thalamic tremor circuits and the effects of deep brain stimulation on them.",
-  "methods_description": "Thalamic LFPs from bilateral DBS leads (VIM and/or posterior subthalamic area), scalp EEG, EMG and tri-axial accelerometry were recorded with TMSi Porti (2048 Hz) or TMSi Saga (4096 Hz) amplifiers. Participants held a posture with both arms raised in blocks of about 20-30 s alternating with rest, under DBS-off and continuous DBS-on conditions. The original Spike2 exports were repackaged to BrainVision format with values unchanged.",
+  "title": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings (He-2025-cortico-10.1093/brain/awae387)",
+  "description": "Simultaneous bilateral thalamic local field potentials (LFPs), scalp EEG, EMG and hand accelerometry recorded from 12 people with essential tremor while their DBS leads were externalised 1-6 days after implantation. Participants held a tremor-provoking posture in alternating blocks with rest, once with DBS off and once with continuous DBS on. The dataset supports investigation of cortico-thalamic tremor circuits and their relationship to deep brain stimulation effects.",
+  "methods_description": "Recordings used TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP against a common reference) amplifiers, with data acquired in Spike2. Channels covered thalamic LFP, scalp EEG, EMG and tri-axial accelerometry of both hands. Participants sat with both arms raised in blocks of about 20-30 s alternating with rest, in DBS-off and continuous DBS-on conditions. The Spike2 exports were repackaged to BrainVision float32 with unchanged values, and markers were converted to events.tsv.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,9 @@
   },
   "keywords": [
     {
-      "term": "essential tremor"
+      "term": "Essential Tremor",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -29,18 +31,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "local field potential"
     },
     {
-      "term": "EEG"
+      "term": "tremor"
     },
     {
-      "term": "Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014202"
-    },
-    {
-      "term": "accelerometry"
+      "term": "cortico-thalamic circuits"
     }
   ],
   "related_identifiers": [
@@ -116,5 +118,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bf706a88f73c0a00fa894e3f72136e7b4f632c97261aa39800096bcec4980b43"
+  "source_hash": "43095b49dd9d3b49ac7d987bf664c3fe154bd9b02eb622dc7d667806275616fc"
 }
