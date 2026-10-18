@@ -15,7 +15,7 @@ R12	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipol
 NAN_2	MISC	µV	n/a	n/a	2048.0	n/a	n/a	bad	flat (all values 0) in the release	unused amplifier input (all zeros), named 'NAN' in the recording
 EMGL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMGR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Aclx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
-Acly	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
-Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Aclx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Acrx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y

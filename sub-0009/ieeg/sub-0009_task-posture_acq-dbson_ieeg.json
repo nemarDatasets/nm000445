@@ -15,7 +15,7 @@
   "DBSChannelCount": 10,
   "EEGChannelCount": 6,
   "EMGChannelCount": 4,
-  "MiscChannelCount": 10,
+  "MiscChannelCount": 9,
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 0,
   "ElectricalStimulation": true,

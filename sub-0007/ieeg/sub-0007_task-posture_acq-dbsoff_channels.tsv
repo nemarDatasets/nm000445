@@ -25,12 +25,12 @@ EML1	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel n
 EML2	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMR1	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMR2	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Aclx	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
-Acly	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
-Aclz	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
-Acrx	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
-Acrz	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+Aclx	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
+Acrx	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
 F-L1	MISC	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (all values 0) in the release	online processing / stimulation-control channel of the recording set-up, named 'F-L1' (not described in the release)
 F-L2	MISC	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (all values 0) in the release	online processing / stimulation-control channel of the recording set-up, named 'F-L2' (not described in the release)
 S-L1	MISC	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (all values 0) in the release	online processing / stimulation-control channel of the recording set-up, named 'S-L1' (not described in the release)

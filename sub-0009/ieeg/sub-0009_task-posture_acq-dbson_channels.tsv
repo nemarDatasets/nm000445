@@ -20,9 +20,9 @@ EML1	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel n
 EML2	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMR1	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMR2	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Acrx	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
-Acrz	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+Acrx	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
 F-R5	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	online processing / stimulation-control channel of the recording set-up, named 'F-R5' (not described in the release)
 F-	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	online processing / stimulation-control channel of the recording set-up, named 'F-' (not described in the release)
 S-R5	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	online processing / stimulation-control channel of the recording set-up, named 'S-R5' (not described in the release)

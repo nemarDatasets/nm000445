@@ -21,8 +21,8 @@ FIDL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel n
 FLBL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 FIDR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 FLBR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
-Acrz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+Acrx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
 FrcL	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	recorded channel FrcL (name as recorded; not described in the release)
 FrcR	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	recorded channel FrcR (name as recorded; not described in the release)

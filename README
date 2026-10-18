@@ -25,8 +25,8 @@ sitting) in blocks of about 20-30 s alternating with rest, once with DBS off and
 - `task-posture_acq-dbs<off|on>`: release files `Posture_off.mat` / `Posture_on.mat`.
 - Channels: every recorded channel of the release `.mat` files, names as recorded, values unchanged (float32), units from
   the Spike2 channel headers (`n/a` where the header has none). Types: `DBS` = thalamic LFP (names `L<k>`/`R<k>` = single
-  contact k of the left/right lead; `L<j><k>` = bipolar pair j-k), `EEG`, `EMG`, `ACCEL` (`Acl*`/`Acr*` = left/right hand
-  accelerometer x/y/z), `REF` (`CREF`, TMSi Saga common reference), `MISC` (force channels FrcL/FrcR and the online
+  contact k of the left/right lead; `L<j><k>` = bipolar pair j-k), `EEG`, `EMG`, `MISC` accelerometers (`Acl*`/`Acr*` = left/right hand
+  accelerometer x/y/z; typed MISC because BIDS iEEG has no accelerometer type), `REF` (`CREF`, TMSi Saga common reference), `MISC` (force channels FrcL/FrcR and the online
   processing / stimulation-control channels of the recording set-up such as F_*, S_*, Amp*, Am*, Rs*, which the release does
   not describe). Duplicate channel names in a recording get a suffix `_2`. All-zero channels are marked `bad`.
 - Amplifiers: TMSi Porti at 2048 Hz (bipolar LFP recording) or TMSi Saga at 4096 Hz (monopolar LFP against the common
@@ -68,3 +68,7 @@ Rec." has day and month masked (`00/00/<year>`). No names were found. BIDS files
 The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki.
 
 Source (verbatim, Materials and methods, Human subjects and experimental protocol): He S et al. (2025), Cortico-thalamic tremor circuits and their associations with deep brain stimulation effects in essential tremor, Brain, doi:10.1093/brain/awae387 (PMC12129747; the paper cited by the source README.txt as First published in). Scope note: the paper studied 15 participants; the source release shares raw data for 12 of them (source README: raw data were shared for 12 participants, while data for the remaining three were not shared due to ethical considerations). This NEMAR dataset redistributes the 12 shared participants (24 posture recordings).
+
+## Channel types (updated 18 Oct 2026)
+
+The hand accelerometer channels (`Acl*`, `Acr*`; 116 rows in 24 recordings) were typed `ACCEL` in channels.tsv, which is not a BIDS iEEG channel type (the validator and `mne_bids` reject or remap it). They are now `MISC`; the description column still identifies them as tri-axial accelerometers, and `MiscChannelCount` in the `_ieeg.json` sidecars counts them. Values and units are unchanged.

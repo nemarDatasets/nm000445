@@ -1,2 +1,5 @@
+1.0.1 2026-10-18
+  - channels.tsv: 116 accelerometer rows (Acl*/Acr*) typed MISC (were ACCEL, not a BIDS iEEG channel type); MiscChannelCount updated in 4 _ieeg.json; README channel-type sentence. Data unchanged (fix-20261018).
+
 1.0.0 2026-10-08
   - Repackaging of doi:10.60964/bndu-kshc-a492 (raw recordings) for NEMAR.

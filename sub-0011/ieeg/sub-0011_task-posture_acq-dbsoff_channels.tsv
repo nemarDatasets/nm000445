@@ -35,6 +35,6 @@ LExt	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel n
 LFle	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 RExt	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 RFle	EMG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Aclx	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
-Acly	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
-Aclz	ACCEL	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
+Aclx	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	MISC	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z

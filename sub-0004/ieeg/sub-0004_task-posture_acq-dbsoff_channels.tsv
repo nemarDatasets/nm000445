@@ -15,12 +15,12 @@ L23	DBS	µV	n/a	n/a	2048.0	bipolar	left	good	n/a	left thalamic DBS lead, bipolar
 R01	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 0-1 (channel name as recorded)
 R12	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 1-2 (channel name as recorded)
 R23	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 2-3 (channel name as recorded)
-Aclx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
-Acly	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
-Aclz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
-Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
-Acrz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+Aclx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
+Acrx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
 FrcL	MISC	µV	n/a	n/a	2048.0	n/a	n/a	bad	flat (all values 0) in the release	recorded channel FrcL (name as recorded; not described in the release)
 FrcR	MISC	µV	n/a	n/a	2048.0	n/a	n/a	bad	flat (all values 0) in the release	recorded channel FrcR (name as recorded; not described in the release)
 F_L01	MISC	µV	n/a	n/a	2048.0	n/a	n/a	bad	flat (all values 0) in the release	online processing / stimulation-control channel of the recording set-up, named 'F_L01' (not described in the release)

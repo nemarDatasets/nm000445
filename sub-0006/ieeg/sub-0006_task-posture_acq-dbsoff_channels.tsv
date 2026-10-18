@@ -15,9 +15,9 @@ R34	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipol
 R45	DBS	µV	n/a	n/a	2048.0	bipolar	right	good	n/a	right thalamic DBS lead, bipolar contacts 4-5 (channel name as recorded)
 EMGL	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
 EMGR	EMG	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	EMG (forearm/hand muscle; channel name as recorded)
-Aclx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
-Acly	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
-Aclz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
-Acrx	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
-Acry	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
-Acrz	ACCEL	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
+Aclx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis x
+Acly	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis y
+Aclz	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the left hand, axis z
+Acrx	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis x
+Acry	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis y
+Acrz	MISC	µV	n/a	n/a	2048.0	n/a	n/a	good	n/a	tri-axial accelerometer on the back of the right hand, axis z
