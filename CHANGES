@@ -1,5 +1,6 @@
 1.0.1 2026-10-18
   - channels.tsv: 116 accelerometer rows (Acl*/Acr*) typed MISC (were ACCEL, not a BIDS iEEG channel type); MiscChannelCount updated in 4 _ieeg.json; README channel-type sentence. Data unchanged (fix-20261018).
+  - (Oct 2026, external review by J. Gadonneix) README: DBS-off vs DBS-on channel-set and casing differences per participant (names kept as recorded); accelerometer µV = sensor output voltage as in the Spike2 headers (values equal the Spike2 values, checked), not acceleration; overlap section names NEMAR nm000442 and the 7 shared participants. Data and sidecars unchanged (code/jfb1030_fix_nm000445.py).
 
 1.0.0 2026-10-08
   - Repackaging of doi:10.60964/bndu-kshc-a492 (raw recordings) for NEMAR.

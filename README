@@ -53,9 +53,13 @@ recordings that are identical to posture recordings of that dataset (same number
 0012 = ET7, 0006 = ET8. For these, `participants.tsv` gives sex and age from He et al. 2021 Table 1. The other folders have
 `n/a`. Group level (He et al. 2025): 15 patients, mean age 69.1 +/- 7.3 years, six female.
 
-## Overlap with other datasets
-The MRC BNDU dataset doi:10.5287/bodleian:ZVNyvrw7R (separate NEMAR derivative dataset) contains the 1 Hz high-passed LFP
-(LFP only) of 13 of the posture recordings included here, plus pegboard and pouring recordings that are not in this dataset.
+## Overlap with other NEMAR datasets
+The MRC BNDU dataset doi:10.5287/bodleian:ZVNyvrw7R (NEMAR derivative dataset nm000442, participants ET1-ET8) contains the
+1 Hz high-passed LFP (LFP only) of 13 of the posture recordings included here, plus pegboard and pouring recordings that are
+not in this dataset. The 13 recordings belong to 7 participants (see Participants and participants.tsv
+`et_tasks_participant`): sub-0003 = nm000442 sub-ET2, sub-0005 = sub-ET3, sub-0004 = sub-ET4 (DBS-off only),
+sub-0015 = sub-ET5, sub-0014 = sub-ET6, sub-0012 = sub-ET7, sub-0006 = sub-ET8. Count these seven people, and the 13 posture
+recordings, once when pooling the two datasets.
 
 ## Privacy
 The `.mat` files stored the original file path in `SmrData.FileName` (folder names with hospital study codes, file names with
@@ -72,3 +76,23 @@ Source (verbatim, Materials and methods, Human subjects and experimental protoco
 ## Channel types (updated 18 Oct 2026)
 
 The hand accelerometer channels (`Acl*`, `Acr*`; 116 rows in 24 recordings) were typed `ACCEL` in channels.tsv, which is not a BIDS iEEG channel type (the validator and `mne_bids` reject or remap it). They are now `MISC`; the description column still identifies them as tri-axial accelerometers, and `MiscChannelCount` in the `_ieeg.json` sidecars counts them. Values and units are unchanged.
+
+## DBS-off vs DBS-on channel sets and accelerometer units (Oct 2026)
+
+Channel names are kept as recorded in each Spike2 file, so the two recordings of a participant can differ in channel set
+and in name casing. 8 of the 12 participants have the same channels in both recordings; the other 4 differ as follows
+(match channels by name case-insensitively, e.g. `FCz`/`Fcz`, when comparing the conditions):
+
+| participant | only in DBS-off | only in DBS-on | same channel, different casing (off / on) |
+|---|---|---|---|
+| sub-0001 | FB, FDI, FleB, FleF, L1, L13 | FIDL, FIDR, FLBL, FLBR | CP3 / Cp3, CP4 / Cp4, FCz / Fcz |
+| sub-0004 | F_FCz, F_L01, S_FCz, S_L01 | F_L12, F_R01, S_L12, S_R01 | - |
+| sub-0009 | Am1, Am2, F-CREF, F-CREF_2, L2, L3, L4, R2, R3, R4, S-CREF, S-CREF_2 | F-, F-R5, S-, S-R5 | - |
+| sub-0011 | L2, L3, L4, R2, R3, R4 | - | - |
+
+Accelerometer units: the Spike2 channel headers give the unit `uV` for every channel of every recording, accelerometers
+included (all channels are RealWave), and the values here equal the Spike2 values exactly (checked on the Spike2 files of
+sub-0001 DBS-off, sub-0003 DBS-off and sub-0014 DBS-on: ratio 1.0). For `Acl*`/`Acr*` the µV in channels.tsv is therefore
+the accelerometers' output voltage as recorded by the amplifier (values of about 1.2-1.8 x 10^6 µV, i.e. a DC level of
+1.2-1.8 V), not an acceleration. The release does not give the sensor's sensitivity, so the values cannot be converted to
+m/s^2; use them as relative tremor signals.
