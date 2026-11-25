@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings",
-  "description": "Simultaneous bilateral thalamic local field potentials (LFPs), scalp EEG, EMG and hand accelerometry recorded from 12 people with essential tremor while their DBS leads were externalised 1-6 days after implantation. Participants held a tremor-provoking posture in alternating blocks with rest, once with DBS off and once with continuous DBS on. The dataset supports investigation of cortico-thalamic tremor circuits and their relationship to deep brain stimulation effects.",
-  "methods_description": "Recordings used TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP against a common reference) amplifiers, with data acquired in Spike2. Channels covered thalamic LFP, scalp EEG, EMG and tri-axial accelerometry of both hands. Participants sat with both arms raised in blocks of about 20-30 s alternating with rest, in DBS-off and continuous DBS-on conditions. The Spike2 exports were repackaged to BrainVision float32 with unchanged values, and markers were converted to events.tsv.",
+  "description": "Simultaneous bilateral thalamic local field potentials from externalised DBS leads, scalp EEG, EMG and tri-axial hand accelerometry recorded in 12 people with essential tremor. Recordings were made 1-6 days after electrode implantation while participants held a tremor-provoking arm posture alternating with rest, with DBS off and with continuous DBS on. The dataset is a BIDS repackaging of raw recordings from the MRC Brain Network Dynamics Unit release, supporting study of cortico-thalamic tremor circuits and DBS effects.",
+  "methods_description": "Thalamic LFPs were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and hand accelerometry using TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP) amplifiers. Participants sat with both arms raised in a posture-holding task in blocks of about 20-30 s alternating with rest, once with DBS off and once with continuous DBS on. Original Spike2 recordings were repackaged to BrainVision format with values unchanged.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,15 +31,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "local field potential"
     },
     {
-      "term": "tremor"
+      "term": "EEG"
+    },
+    {
+      "term": "accelerometry"
     },
     {
       "term": "cortico-thalamic circuits"
@@ -118,5 +116,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43095b49dd9d3b49ac7d987bf664c3fe154bd9b02eb622dc7d667806275616fc"
+  "source_hash": "fed899c33f4b205f4ee6067ca9c39edb7e67286839b613d0242af0d9a997f3a0"
 }
