@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings",
-  "description": "Simultaneous bilateral thalamic local field potentials from externalised DBS leads, scalp EEG, EMG and tri-axial hand accelerometry recorded in 12 people with essential tremor. Recordings were made 1-6 days after electrode implantation while participants held a tremor-provoking arm posture alternating with rest, with DBS off and with continuous DBS on. The dataset is a BIDS repackaging of raw recordings from the MRC Brain Network Dynamics Unit release, supporting study of cortico-thalamic tremor circuits and DBS effects.",
-  "methods_description": "Thalamic LFPs were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and hand accelerometry using TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP) amplifiers. Participants sat with both arms raised in a posture-holding task in blocks of about 20-30 s alternating with rest, once with DBS off and once with continuous DBS on. Original Spike2 recordings were repackaged to BrainVision format with values unchanged.",
+  "title": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw",
+  "description": "This dataset contains simultaneous bilateral thalamic local field potentials from externalised DBS leads, scalp EEG, EMG and tri-axial hand accelerometry in 12 people with essential tremor. Recordings were made 1-6 days after implantation while participants held a tremor-provoking arm posture alternating with rest, with DBS off and with continuous DBS on. It is a signal-identical BIDS conversion of the MRC Brain Network Dynamics Unit release and supports study of cortico-thalamic tremor circuits and DBS effects.",
+  "methods_description": "Thalamic LFPs were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and hand accelerometry using TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP) amplifiers. Participants held a posture with both arms raised to shoulder level in blocks of about 20-30 s alternating with rest, once with DBS off and once with continuous DBS on. Spike2 recordings were repackaged to BrainVision float32 with unchanged values and markers converted to events.tsv.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "accelerometry"
     },
     {
-      "term": "cortico-thalamic circuits"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -116,5 +116,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fed899c33f4b205f4ee6067ca9c39edb7e67286839b613d0242af0d9a997f3a0"
+  "source_hash": "0acecec1b732368d819ef41b7a7f71f339c4465be5c3c8917f304bac5e69bf8a"
 }
