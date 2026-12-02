@@ -1,5 +1,5 @@
 {
-  "Name": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings",
+  "Name": "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -43,10 +43,10 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.60964/bndu-kshc-a492",
+      "DOI": "10.60964/bndu-kshc-a492",
       "URL": "https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs",
       "Version": "2025 (Cortico-thalmo-tremor.zip, sha256 in the W12 ledger)"
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
