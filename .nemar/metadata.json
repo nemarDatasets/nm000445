@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions",
-  "description": "This dataset contains simultaneous bilateral thalamic local field potentials from externalised DBS leads, scalp EEG, EMG and tri-axial hand accelerometry in 12 people with essential tremor. Recordings were made 1-6 days after implantation while participants held a tremor-provoking arm posture alternating with rest, with DBS off and with continuous DBS on. It is a signal-identical BIDS conversion of the MRC Brain Network Dynamics Unit release and supports study of cortico-thalamic tremor circuits and DBS effects.",
-  "methods_description": "Thalamic LFPs were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and hand accelerometry using TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP) amplifiers. Participants held a posture with both arms raised to shoulder level in blocks of about 20-30 s alternating with rest, once with DBS off and once with continuous DBS on. Spike2 recordings were repackaged to BrainVision float32 with unchanged values and markers converted to events.tsv.",
+  "description": "Simultaneous thalamic local field potentials from bilateral deep brain stimulation (DBS) leads, scalp EEG, EMG and hand accelerometry recorded from people with essential tremor. Recordings were made while the DBS leads were externalised 1-6 days after implantation. Participants held a tremor-provoking posture alternating with rest, once with DBS off and once with continuous DBS on. The BIDS release covers 12 participants and 24 recordings, and supports study of cortico-thalamic tremor circuits and DBS effects.",
+  "methods_description": "Thalamic LFPs were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and tri-axial hand accelerometry. TMSi Porti amplifiers (2048 Hz, bipolar LFP) or TMSi Saga amplifiers (4096 Hz, monopolar LFP against a common reference) were used. Participants held a posture with both arms raised in blocks of about 20-30 s alternating with rest, in separate DBS-off and continuous DBS-on recordings. Spike2 markers were converted to BIDS events.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,9 +16,7 @@
   },
   "keywords": [
     {
-      "term": "Essential Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
+      "term": "essential tremor"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -37,10 +35,12 @@
       "term": "EEG"
     },
     {
-      "term": "accelerometry"
+      "term": "Tremor",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014202"
     },
     {
-      "term": "iEEG"
+      "term": "cortico-thalamic circuits"
     }
   ],
   "related_identifiers": [
@@ -116,5 +116,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0acecec1b732368d819ef41b7a7f71f339c4465be5c3c8917f304bac5e69bf8a"
+  "source_hash": "9855b8aba712ce5963bef91a98aaab2fa23ccabd03259986a8a5c3d81c7f0f28"
 }
