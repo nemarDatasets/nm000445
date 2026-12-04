@@ -1,5 +1,8 @@
-# Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw
+# Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions. This deposit contains 12 participant(s); 24 iEEG recording(s); task(s): posture. Source record: https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs.
 Simultaneous thalamic local field potentials (LFPs) from bilateral DBS leads (targeting the ventral intermediate thalamus
 (VIM) and/or the posterior subthalamic area / zona incerta), scalp EEG, EMG and tri-axial hand accelerometry from people with
 essential tremor, recorded while the DBS leads were externalised 1-6 days after implantation. Participants held a
@@ -9,7 +12,7 @@ sitting) in blocks of about 20-30 s alternating with rest, once with DBS off and
 
 ## Citation and contact
 
-Shenghong He, Huiling Tan. "Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw". https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs. This deposit is a signal-identical BIDS conversion of that release.
+Shenghong He, Huiling Tan. "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions". https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 - Dataset: He S, Tan H. "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and
@@ -104,9 +107,13 @@ m/s^2; use them as relative tremor signals.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-SA-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki..
 
 ## At a glance
 
 - 12 participant(s); task(s): posture (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) using b3w12_convert_etb.py without altering the underlying signal values. Sidecar sampling frequency: 2048.0 Hz.
