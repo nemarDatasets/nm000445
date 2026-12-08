@@ -6,6 +6,28 @@
   "methods_description": "Thalamic LFPs (VIM and/or posterior subthalamic area) were recorded from externalised bilateral DBS leads together with scalp EEG, EMG and tri-axial hand accelerometry using TMSi Porti (2048 Hz, bipolar LFP) or TMSi Saga (4096 Hz, monopolar LFP) amplifiers. Participants sat with both arms raised to shoulder level in posture-holding blocks of about 20-30 s alternating with rest, in one DBS-off and one continuous DBS-on recording.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "9.7 GB (127 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".md",
+    ".py",
+    ".smr",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "9855b8aba712ce5963bef91a98aaab2fa23ccabd03259986a8a5c3d81c7f0f28",
   "authors": {
     "Shenghong He": {
       "orcid": "0000-0002-5269-1902"
@@ -94,27 +116,5 @@
       "funder_name": "Medical Research Council",
       "award_number": "MR/X023141/1"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "9.71 GB (127 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".mat",
-    ".md",
-    ".py",
-    ".smr",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "9855b8aba712ce5963bef91a98aaab2fa23ccabd03259986a8a5c3d81c7f0f28"
+  ]
 }
