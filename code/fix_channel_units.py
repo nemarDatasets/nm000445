@@ -1,8 +1,8 @@
-"""jfb1030 fix for nm000445 (external review by J. Gadonneix, Oct 2026). Idempotent; run from the dataset root:
-    python code/jfb1030_fix_nm000445.py
+"""Channel-unit documentation fix for nm000445 (external review by J. Gadonneix, Oct 2026). Idempotent; run from the dataset root:
+    python code/fix_channel_units.py
 README only (no data or sidecar change):
 1. accelerometer units: the Spike2 header gives 'uV' for every channel, accelerometers included, and the BIDS values equal the
-   Spike2 RealWave values (ratio 1.0; checked in a Voyager Job on 3 recordings, S5-G2 evidence g2ev1). The values are therefore
+   Spike2 RealWave values (ratio 1.0; checked on 3 recordings). The values are therefore
    the accelerometers' output voltage in uV (DC level about 1.2-1.8 V), not an acceleration; the release gives no sensitivity.
 2. channel sets differ between the DBS-off and DBS-on recordings of 4 participants (names as recorded: casing FCz/Fcz,
    CP3/Cp3, CP4/Cp4 in sub-0001; contacts, EMG and online-control channels): listed per participant.
@@ -73,7 +73,7 @@ ch = open("CHANGES", encoding="utf-8").read()
 bullet = ("  - (Oct 2026, external review by J. Gadonneix) README: DBS-off vs DBS-on channel-set and casing differences per participant "
           "(names kept as recorded); accelerometer µV = sensor output voltage as in the Spike2 headers (values equal the Spike2 values, "
           "checked), not acceleration; overlap section names NEMAR nm000442 and the 7 shared participants. Data and sidecars unchanged "
-          "(code/jfb1030_fix_nm000445.py).")
+          "(code/fix_channel_units.py).")
 if bullet not in ch:
     lines = ch.split("\n"); i = 1
     while i < len(lines) and lines[i].startswith("  "):

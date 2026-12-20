@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) iEEG dataset: Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions. This deposit contains 12 participant(s); 24 iEEG recording(s); task(s): posture. Source record: https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs.
+BIDS (raw) iEEG dataset: Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions. This deposit contains 12 participants; 24 BIDS iEEG recordings and 48 source recording files (24 `.mat` plus 24 `.smr`); task: posture. Source record: https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs.
 Simultaneous thalamic local field potentials (LFPs) from bilateral DBS leads (targeting the ventral intermediate thalamus
 (VIM) and/or the posterior subthalamic area / zona incerta), scalp EEG, EMG and tri-axial hand accelerometry from people with
 essential tremor, recorded while the DBS leads were externalised 1-6 days after implantation. Participants held a
@@ -27,7 +27,7 @@ Shenghong He, Huiling Tan. "Bilateral recordings of EEGs, LFPs, and tremor in pe
   Oxford Biomedical Research Centre; Guarantors of Brain.
 
 ## Contents
-- 12 participants (`sub-<folder>` = release folders 0001, 0003, 0004, 0005, 0006, 0007, 0009, 0011, 0012, 0013, 0014, 0015), 24 continuous recordings,
+- 12 participants (`sub-<folder>` = release folders 0001, 0003, 0004, 0005, 0006, 0007, 0009, 0011, 0012, 0013, 0014, 0015), 24 continuous BIDS recordings and 48 source recording files,
   2.92 h in total (about 3-12 min each). The paper recorded 15 participants; the release shares raw data for 12. For
   folders 0002, 0008 and 0010 it only has 2-s epochs (`ftData_*.mat`, processed), which are not included here.
 - `task-posture_acq-dbs<off|on>`: release files `Posture_off.mat` / `Posture_on.mat`.
@@ -112,7 +112,86 @@ m/s^2; use them as relative tremor signals.
 
 ## At a glance
 
-- 12 participant(s); task(s): posture (conversion is signal-identical; details in Conversion below).
+- 12 participants; task: posture; 24 BIDS iEEG recordings; 48 source recording files. Conversion is signal-identical (details below).
+
+## Recording inventory
+
+Each row is one BIDS recording. The channel count is the number of data rows in its `*_channels.tsv`; the event count is the number of data rows in its `*_events.tsv`. Sampling frequencies are read from the corresponding `*_ieeg.json` sidecars.
+
+| participant | acquisition | channels | sampling rate (Hz) | events |
+|---|---|---:|---:|---:|
+| sub-0001 | DBS-OFF | 29 | 2048 | 42 |
+| sub-0001 | DBS-ON | 27 | 2048 | 48 |
+| sub-0003 | DBS-OFF | 18 | 2048 | 46 |
+| sub-0003 | DBS-ON | 18 | 2048 | 42 |
+| sub-0004 | DBS-OFF | 30 | 2048 | 29 |
+| sub-0004 | DBS-ON | 30 | 2048 | 26 |
+| sub-0005 | DBS-OFF | 28 | 2048 | 21 |
+| sub-0005 | DBS-ON | 28 | 2048 | 18 |
+| sub-0006 | DBS-OFF | 22 | 2048 | 45 |
+| sub-0006 | DBS-ON | 22 | 2048 | 45 |
+| sub-0007 | DBS-OFF | 40 | 4096 | 21 |
+| sub-0007 | DBS-ON | 40 | 4096 | 21 |
+| sub-0009 | DBS-OFF | 38 | 4096 | 30 |
+| sub-0009 | DBS-ON | 30 | 4096 | 24 |
+| sub-0011 | DBS-OFF | 39 | 4096 | 30 |
+| sub-0011 | DBS-ON | 33 | 4096 | 27 |
+| sub-0012 | DBS-OFF | 26 | 2048 | 45 |
+| sub-0012 | DBS-ON | 26 | 2048 | 52 |
+| sub-0013 | DBS-OFF | 42 | 4096 | 18 |
+| sub-0013 | DBS-ON | 42 | 4096 | 18 |
+| sub-0014 | DBS-OFF | 28 | 2048 | 52 |
+| sub-0014 | DBS-ON | 28 | 2048 | 50 |
+| sub-0015 | DBS-OFF | 20 | 2048 | 52 |
+| sub-0015 | DBS-ON | 20 | 2048 | 52 |
+
+`events.tsv` contains the recorded Spike2 `Marker` events and derived `posture_hold` events. Marker values 2 and 3 indicate posture-block start and end according to the source README; values 0 and 1 are also present but are not described there.
+
+## Sourcedata inventory
+
+`sourcedata/bndu-cortico-thalamo-tremor/` contains exactly 119 files: 54 `.mat` files (24 raw `Posture_off.mat`/`Posture_on.mat` files and 30 processed `ftData_hf_DBS.mat`/`ftData_no_DBS.mat` files), 24 `.smr` files, 40 `.txt` files, and one `.md` manifest. The exact per-folder breakdown is:
+
+| folder | files | count |
+|---|---|---:|
+| `0001`, `0003`, `0004`, `0005`, `0006`, `0007`, `0009`, `0011`, `0012`, `0013`, `0014`, `0015` (each) | `Posture_off.mat`, `Posture_on.mat`, `ftData_hf_DBS.mat`, `ftData_no_DBS.mat`, `Posture_off.smr`, `Posture_on.smr`, `deltaT2.txt`, `fileName_hf_DBS.txt`, `fileName_no_DBS.txt` | 9 each (108 total) |
+| `0002`, `0008`, `0010` (each) | `ftData_hf_DBS.mat`, `ftData_no_DBS.mat`, `deltaT2.txt` | 3 each (9 total) |
+| sourcedata root | `README.txt` | 1 |
+| sourcedata root | `SOURCEDATA_ADDED_202610.md` | 1 |
+
+The source README describes the raw `.mat`/`.smr` files, `deltaT2.txt`, and the `fileName_*.txt` files. The `ftData_*.mat` files are processed 2-second epochs and are retained in sourcedata; they are not converted into BIDS recordings. The conversion notes and privacy notes above remain the applicable description; no additional interpretation is assigned to the numbered folders.
+
+## Directory layout
+
+```text
+.nemar/
+  metadata.json
+dataset_description.json
+README
+CHANGES
+LICENSE
+participants.json
+participants.tsv
+task-posture_events.json
+code/
+  b3w12_convert_etb.py
+  b3w3_common.py
+  conversion_report.json
+  fix_channel_units.py
+sourcedata/bndu-cortico-thalamo-tremor/
+  0001/ ... 0015/   (the 15 release folders; 0002, 0008, and 0010 contain processed files only)
+  README.txt
+  SOURCEDATA_ADDED_202610.md
+sub-<folder>/ieeg/
+  *_ieeg.eeg
+  *_ieeg.vhdr
+  *_ieeg.vmrk
+  *_ieeg.json
+  *_channels.tsv
+  *_events.tsv
+  *_space-Other_electrodes.tsv
+  *_space-Other_electrodes.json
+  *_space-Other_coordsystem.json
+```
 
 ## Conversion
 

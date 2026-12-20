@@ -1,6 +1,6 @@
 """d3-mrc-et-bilateral (MRC BNDU Cambium doi:10.60964/bndu-kshc-a492, CC BY-SA 4.0) -> raw BIDS-iEEG dataset.
 
-Release (measured, Jobs ieeg-b3w12-insp-et-bilateral-1008070428, ieeg-b3w12-etb-probe-1008071406): folders 0001-0015; 12 have the
+Release (measured during inspection and validation): folders 0001-0015; 12 have the
 raw posture-task recordings Posture_off.mat / Posture_on.mat (MATLAB v7.3; SmrData.FileName, SR, WvTits, WvData, markerData,
 markerTime; written from the Spike2 .smr by the authors' SMR_File_To_Mat.m, which only scales int16 by the channel scale/offset)
 and the same recordings as Spike2 .smr. Folders 0002, 0008, 0010 only have ftData_*.mat (2-s epochs, processed): not converted.
@@ -31,8 +31,8 @@ from b3w3_common import scrub_mat_header, wjson, write_vhdr, wtsv  # noqa: E402
 mne.set_log_level("ERROR")
 W, OUT = sys.argv[1], sys.argv[2]
 X = glob.glob(os.path.join(W, "extracted", "Cortico-thalmo-tremor", "BNDU*"))[0]
-# Same recordings as d3-mrc-et-tasks (identical sample counts of the posture files + zero-lag correlation of the 1 Hz high-passed LFP,
-# probe Job ieeg-b3w12-etb-probe-1008071406). ETk = patient k of He et al. 2021 Table 1 = patient 1-7/12 of He et al. 2025 Table 1.
+# Same recordings as d3-mrc-et-tasks (identical sample counts of the posture files + zero-lag correlation of the 1 Hz high-passed LFP).
+# ETk = patient k of He et al. 2021 Table 1 = patient 1-7/12 of He et al. 2025 Table 1.
 MATCH = {"0003": ("ET2", "off+on"), "0005": ("ET3", "off+on"), "0004": ("ET4", "off only (the on files differ)"), "0015": ("ET5", "off+on"),
          "0014": ("ET6", "off+on"), "0012": ("ET7", "off+on"), "0006": ("ET8", "off+on")}
 T1 = {"ET2": ("M", 61), "ET3": ("M", 75), "ET4": ("M", 70), "ET5": ("F", 62), "ET6": ("M", 70), "ET7": ("M", 67), "ET8": ("F", 65)}
@@ -74,7 +74,7 @@ def ctype(t):
     if t in EMG:
         return "EMG"
     if re.match(r"^Ac[lr][xyz]$", t):
-        return "ACCEL"
+        return "MISC"
     return "MISC"
 
 
@@ -172,7 +172,7 @@ for f in mats:
                      "flat (all values 0) in the release" if st == "bad" else "n/a", cdesc(t, sr)])
     wtsv(os.path.join(D, stem + "_channels.tsv"),
          ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"], crow)
-    counts = {k: sum(1 for r in crow if r[1] == k) for k in ("DBS", "EEG", "EMG", "ACCEL", "MISC", "REF")}
+    counts = {k: sum(1 for r in crow if r[1] == k) for k in ("DBS", "EEG", "EMG", "MISC", "REF")}
     wjson(os.path.join(D, stem + "_ieeg.json"), {
         "TaskName": "posture",
         "TaskDescription": "Tremor-provoking posture (both arms raised to shoulder level, elbows flexed, fingers pointing to the centre, sitting) held for ~20-30 s per block, alternating with rest, 6-10 blocks; DBS %s (release README; He et al. 2025)" % cond.upper(),
@@ -184,7 +184,7 @@ for f in mats:
         "iEEGGround": "n/a",
         "iEEGPlacementScheme": "bilateral DBS leads targeting VIM thalamus and/or PSA/ZI (He et al. 2025)",
         "RecordingType": "continuous", "RecordingDuration": round(n / sr, 6),
-        "DBSChannelCount": counts["DBS"], "EEGChannelCount": counts["EEG"], "EMGChannelCount": counts["EMG"], "MiscChannelCount": counts["MISC"] + counts["ACCEL"] + counts["REF"],
+        "DBSChannelCount": counts["DBS"], "EEGChannelCount": counts["EEG"], "EMGChannelCount": counts["EMG"], "MiscChannelCount": counts["MISC"] + counts["REF"],
         "ECOGChannelCount": 0, "SEEGChannelCount": 0,
         "ElectricalStimulation": cond == "on",
         "ElectricalStimulationParameters": "DBS-%s. He et al. 2025: continuous monopolar stimulation, 130 Hz, 60 us pulse width, 20 us interphase gap; bilateral except patients 1, 2 and 14 (unilateral)" % cond.upper(),
@@ -276,7 +276,7 @@ json.dump(rep, open(os.path.join(W, "CONVERT_REPORT_FULL.json"), "w"), indent=1)
 hrs = sum(r["dur_s"] for r in rep["recordings"]) / 3600
 DOI = "10.60964/bndu-kshc-a492"
 wjson(os.path.join(OUT, "dataset_description.json"), {
-    "Name": "Bilateral thalamic LFP, EEG, EMG and hand tremor in essential tremor during posture holding, DBS off and on (He, Tan; MRC BNDU; raw)",
+    "Name": "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions",
     "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0",
     "Authors": ["Shenghong He", "Huiling Tan"],
     "HowToAcknowledge": "Cite the dataset (He S, Tan H. Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions. University of Oxford, 2025. doi:10.60964/bndu-kshc-a492) and He S et al. Cortico-thalamic tremor circuits and their associations with deep brain stimulation effects in essential tremor. Brain 2025;148(6):2093-2107.",
@@ -287,10 +287,10 @@ wjson(os.path.join(OUT, "dataset_description.json"), {
     "Keywords": ["essential tremor", "deep brain stimulation", "thalamus", "VIM", "local field potential", "EEG", "tremor", "accelerometer", "cortico-thalamic"],
     "GeneratedBy": [{"Name": "b3w12_convert_etb.py", "Description": "Repackaging of the authors' raw .mat exports of the Spike2 recordings to BrainVision float32 with unchanged values; markers to events.tsv. Code in code/."}],
     "SourceDatasets": [{"DOI": "doi:" + DOI, "URL": "https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs",
-                        "Version": "2025 (Cortico-thalmo-tremor.zip, sha256 in the W12 ledger)"}],
+                        "Version": "2025"}],
 })
 sub_list = ", ".join(s[4:] for s in subs)
-open(os.path.join(OUT, "README"), "w").write(f"""# Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on (MRC BNDU) - raw
+open(os.path.join(OUT, "README"), "w").write(f"""# Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions
 
 Simultaneous thalamic local field potentials (LFPs) from bilateral DBS leads (targeting the ventral intermediate thalamus
 (VIM) and/or the posterior subthalamic area / zona incerta), scalp EEG, EMG and tri-axial hand accelerometry from people with
@@ -317,7 +317,7 @@ sitting) in blocks of about 20-30 s alternating with rest, once with DBS off and
 - `task-posture_acq-dbs<off|on>`: release files `Posture_off.mat` / `Posture_on.mat`.
 - Channels: every recorded channel of the release `.mat` files, names as recorded, values unchanged (float32), units from
   the Spike2 channel headers (`n/a` where the header has none). Types: `DBS` = thalamic LFP (names `L<k>`/`R<k>` = single
-  contact k of the left/right lead; `L<j><k>` = bipolar pair j-k), `EEG`, `EMG`, `ACCEL` (`Acl*`/`Acr*` = left/right hand
+  contact k of the left/right lead; `L<j><k>` = bipolar pair j-k), `EEG`, `EMG`, `MISC` (`Acl*`/`Acr*` = left/right hand
   accelerometer x/y/z), `REF` (`CREF`, TMSi Saga common reference), `MISC` (force channels FrcL/FrcR and the online
   processing / stimulation-control channels of the recording set-up such as F_*, S_*, Amp*, Am*, Rs*, which the release does
   not describe). Duplicate channel names in a recording get a suffix `_2`. All-zero channels are marked `bad`.
