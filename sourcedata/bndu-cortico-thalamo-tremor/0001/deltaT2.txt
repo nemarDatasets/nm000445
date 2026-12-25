@@ -1,6 +1,0 @@
-lfpL L02
-lfpR R13
-eegL C3
-eegR C4
-accR Acrz
-freR 5

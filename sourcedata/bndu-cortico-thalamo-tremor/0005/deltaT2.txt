@@ -1,6 +1,0 @@
-lfpL L23
-lfpR R12
-accL Aclz
-accR Acrz
-freL 4
-freR 4.5

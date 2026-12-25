@@ -1,4 +1,0 @@
-lfpL L15
-lfpR R15
-accL Acly
-freL 7

@@ -1,6 +1,0 @@
-lfpL L01
-lfpR R12
-accL Aclz
-accR Acrz
-freL 6
-freR 3.5

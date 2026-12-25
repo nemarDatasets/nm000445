@@ -1,4 +1,0 @@
-lfpL L47
-lfpR R16
-accL Aclx
-freL 4
