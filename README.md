@@ -21,6 +21,10 @@ The study enrolled 15 people. The archive README says the authors shared raw dat
 
 The current tree contains no native MATLAB or Spike2 files. The native files and accompanying text were removed from this copy in an earlier revision. Each converted recording has a BrainVision float32 signal file (`.eeg`), header (`.vhdr`), marker file (`.vmrk`), iEEG JSON sidecar, channel table and event table. The converter in `code/b3w12_convert_etb.py` writes the raw waveform arrays without additional filtering, resampling or re-referencing. The conversion report records the sample count and round-trip check for each recording.
 
+## BIDS directory layout
+
+The root participant table and dictionary describe the cohort. Each `sub-<label>/ieeg/` directory contains the two acquisitions, electrode tables and coordinate metadata. The recordings have 18 to 42 channels each. Use the corresponding `*_channels.tsv` and `*_events.tsv` for each acquisition and the shared `task-posture_events.json` for marker definitions. The light quality report in `derivatives/neuralreport/report.html` summarizes recording metadata and timelines.
+
 ## Signals and events
 
 The study recorded bilateral thalamic local field potentials (DBS), scalp EEG, EMG and hand accelerometry. TMS International Porti recordings retain the acquisition rate of 2048 Hz (16 recordings), and Saga recordings retain 4096 Hz (8 recordings). The paper describes differential bipolar recording with Porti and monopolar recording against a common reference with Saga. The reference for individual single-contact Porti channels is unspecified. Electrode tables give hemisphere and study target. Coordinates are unavailable.
