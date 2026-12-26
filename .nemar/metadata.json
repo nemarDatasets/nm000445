@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions",
-  "description": "This dataset contains 24 continuous bilateral recordings from 12 people with essential tremor, comprising thalamic local field potentials from deep brain stimulation electrodes, scalp EEG, EMG and hand accelerometry. Participants alternated seated rest with a posture task of holding both arms raised to provoke tremor. Each completed the task with DBS off and with continuous DBS on. The data support investigation of cortico-thalamic tremor circuits and the effects of stimulation.",
-  "methods_description": "Thalamic LFPs, scalp EEG, EMG and hand accelerometry were recorded with TMS International Porti (2048 Hz) or Saga (4096 Hz) amplifiers. Participants alternated seated rest with holding both arms raised and elbows flexed, once with DBS off and once with continuous DBS on. Raw Spike2 exports were converted to BrainVision float32 format without filtering, resampling or re-referencing. Posture-block markers were retained as events.",
+  "description": "Bilateral thalamic local field potentials from deep brain stimulation electrodes, scalp EEG, EMG, and hand accelerometry were recorded in 12 people with essential tremor. Participants alternated between seated rest and holding both arms raised to provoke tremor, with deep brain stimulation off and with continuous stimulation on. The dataset supports study of cortico-thalamic tremor circuits and the effects of DBS on them.",
+  "methods_description": "Recordings used TMS International Porti (2048 Hz) and Saga (4096 Hz) amplifiers. Signals included thalamic LFPs from DBS leads, scalp EEG, EMG, and hand accelerometry. Each participant performed a posture task alternating rest and arms-raised tremor-provoking holds, once with DBS off and once with continuous DBS on. Raw Spike2 exports were converted to BrainVision format without filtering, resampling, or re-referencing.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,23 +24,21 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "local field potential"
-    },
-    {
-      "term": "EEG"
-    },
-    {
       "term": "Thalamus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
-      "term": "Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014202"
+      "term": "local field potentials"
     },
     {
-      "term": "accelerometry"
+      "term": "EEG"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "accelerometer"
     }
   ],
   "related_identifiers": [
@@ -104,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "340f2697a4e1d04b5fd2c171645180b93d994630cfa69b6b4b91cb228fdde434"
+  "source_hash": "669e816e1dafb710206bd1c2a1dbbe861a120c787e670228cd0154ce2989d819"
 }
