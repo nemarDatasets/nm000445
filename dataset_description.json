@@ -44,5 +44,8 @@
       "Version": "2025"
     }
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.7",
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki."
+  ]
 }
