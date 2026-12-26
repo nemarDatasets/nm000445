@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions",
-  "description": "This dataset contains 24 continuous recordings from 12 people with essential tremor, comprising bilateral thalamic local field potentials from deep brain stimulation electrodes, scalp EEG, EMG and hand accelerometry. Participants alternated seated rest with a posture task that provokes tremor, performed with deep brain stimulation off and with continuous stimulation on. The data support investigation of cortico-thalamic tremor circuits and the effects of stimulation. They are provided as a raw BIDS iEEG conversion of the original Oxford archive.",
-  "methods_description": "Bilateral thalamic LFPs, scalp EEG, EMG and hand accelerometry were recorded with TMS International Porti (2048 Hz, 16 recordings) and Saga (4096 Hz, 8 recordings) amplifiers. Participants alternated seated rest with holding both arms raised with elbows flexed, under DBS-OFF and continuous DBS-ON conditions. Raw Spike2 exports were converted to BrainVision float32 without filtering, resampling or re-referencing.",
+  "description": "This dataset contains 24 continuous bilateral recordings from 12 people with essential tremor, comprising thalamic local field potentials from deep brain stimulation electrodes, scalp EEG, EMG and hand accelerometry. Participants alternated seated rest with a posture task of holding both arms raised to provoke tremor. Each completed the task with DBS off and with continuous DBS on. The data support investigation of cortico-thalamic tremor circuits and the effects of stimulation.",
+  "methods_description": "Thalamic LFPs, scalp EEG, EMG and hand accelerometry were recorded with TMS International Porti (2048 Hz) or Saga (4096 Hz) amplifiers. Participants alternated seated rest with holding both arms raised and elbows flexed, once with DBS off and once with continuous DBS on. Raw Spike2 exports were converted to BrainVision float32 format without filtering, resampling or re-referencing. Posture-block markers were retained as events.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D014202"
     },
     {
-      "term": "accelerometer"
+      "term": "accelerometry"
     }
   ],
   "related_identifiers": [
@@ -104,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e8df8788263208b4f85a4ca9b6c41f24715fcd6af38dfd4aebadc2535c31edd7"
+  "source_hash": "340f2697a4e1d04b5fd2c171645180b93d994630cfa69b6b4b91cb228fdde434"
 }
