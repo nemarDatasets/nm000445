@@ -1,17 +1,22 @@
+1.0.7	2026-12-26
+  - Reconcile the raw and converted inventory with the removal of native files. Retain the Oxford citation and licence.
+  - Remove inferred participant links and derived demographics from the participant table, documentation and conversion code.
+  - Clarify stimulation and reference information and add a NeuralReport quality report.
+
 1.0.6	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Gate v3.0 curation: corrected README inventory and directory layout, removed internal provenance wording, synchronized converter metadata, and renamed the channel-unit fix script.
+  - Curation: corrected README inventory and directory layout, removed internal provenance wording, synchronized converter metadata, and renamed the channel-unit fix script.
 
-1.0.5 2026-12-15
+1.0.5	2026-12-15
   - Update metadata date.
 
-1.0.4 2026-12-04
+1.0.4	2026-12-04
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
   - repaired false no-licence boilerplate for open SPDX licence.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: Name 'Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -19,13 +24,13 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-25
+1.0.2	2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Bilateral thalamic LFP, EEG and tremor in essential tremor, DBS off and on: raw recordings'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
-1.0.1 2026-10-18
+1.0.1	2026-10-18
   - channels.tsv: 116 accelerometer rows (Acl*/Acr*) typed MISC (were ACCEL, not a BIDS iEEG channel type); MiscChannelCount updated in 4 _ieeg.json; README channel-type sentence. Data unchanged (fix-20261018).
-  - (Oct 2026, external review by J. Gadonneix) README: DBS-off vs DBS-on channel-set and casing differences per participant (names kept as recorded); accelerometer µV = sensor output voltage as in the Spike2 headers (values equal the Spike2 values, checked), not acceleration; overlap section names NEMAR nm000442 and the 7 shared participants. Data and sidecars unchanged (code/fix_channel_units.py).
+  - (Oct 2026, external review by J. Gadonneix) README: DBS-off vs DBS-on channel-set and casing differences per participant (names kept as recorded); accelerometer µV = sensor output voltage as in the Spike2 headers (values equal the Spike2 values, checked), not acceleration. Data and sidecars unchanged (code/fix_channel_units.py).
 
-1.0.0 2026-10-08
+1.0.0	2026-10-08
   - Repackaging of doi:10.60964/bndu-kshc-a492 (raw recordings) for NEMAR.
