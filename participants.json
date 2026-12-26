@@ -1,28 +1,11 @@
 {
   "participant_id": {
-    "Description": "sub-<folder> = release folder 0001-0015 (the release says this numbering does not match the subject ids of its processed tables; it is not the patient numbering of He et al. 2025)"
+    "Description": "Participant label used consistently across both stimulation conditions within this dataset."
   },
   "diagnosis": {
     "Description": "essential tremor (release; He et al. 2025)"
   },
   "amplifier": {
     "Description": "TMSi Porti (2048 Hz) or TMSi Saga (4096 Hz), from the recording header / sampling rate"
-  },
-  "sex": {
-    "Description": "Only where the participant is identified by data: He et al. 2021 Table 1 for the matched et_tasks_participant",
-    "Levels": {
-      "F": "female",
-      "M": "male"
-    }
-  },
-  "age": {
-    "Description": "Only where the participant is identified by data: age (years) in He et al. 2021 Table 1 for the matched et_tasks_participant",
-    "Units": "year"
-  },
-  "et_tasks_participant": {
-    "Description": "Participant of the MRC BNDU dataset doi:10.5287/bodleian:ZVNyvrw7R (Rodriguez, He, Tan 2022; NEMAR derivative of it) whose posture recordings are identical to this participant's (same sample count, zero-lag correlation of the 1 Hz high-passed LFP up to 0.998)"
-  },
-  "et_tasks_shared_recordings": {
-    "Description": "which posture recordings are shared with that dataset"
   }
 }

@@ -1,13 +1,13 @@
-participant_id	diagnosis	amplifier	sex	age	et_tasks_participant	et_tasks_shared_recordings
-sub-0001	essential tremor	TMSi Porti	n/a	n/a	n/a	n/a
-sub-0003	essential tremor	TMSi Porti	M	61	ET2	off+on
-sub-0004	essential tremor	TMSi Porti	M	70	ET4	off only (the on files differ)
-sub-0005	essential tremor	TMSi Porti	M	75	ET3	off+on
-sub-0006	essential tremor	TMSi Porti	F	65	ET8	off+on
-sub-0007	essential tremor	TMSi Saga	n/a	n/a	n/a	n/a
-sub-0009	essential tremor	TMSi Saga	n/a	n/a	n/a	n/a
-sub-0011	essential tremor	TMSi Saga	n/a	n/a	n/a	n/a
-sub-0012	essential tremor	TMSi Porti	M	67	ET7	off+on
-sub-0013	essential tremor	TMSi Saga	n/a	n/a	n/a	n/a
-sub-0014	essential tremor	TMSi Porti	M	70	ET6	off+on
-sub-0015	essential tremor	TMSi Porti	F	62	ET5	off+on
+participant_id	diagnosis	amplifier
+sub-0001	essential tremor	TMSi Porti
+sub-0003	essential tremor	TMSi Porti
+sub-0004	essential tremor	TMSi Porti
+sub-0005	essential tremor	TMSi Porti
+sub-0006	essential tremor	TMSi Porti
+sub-0007	essential tremor	TMSi Saga
+sub-0009	essential tremor	TMSi Saga
+sub-0011	essential tremor	TMSi Saga
+sub-0012	essential tremor	TMSi Porti
+sub-0013	essential tremor	TMSi Saga
+sub-0014	essential tremor	TMSi Porti
+sub-0015	essential tremor	TMSi Porti

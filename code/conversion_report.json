@@ -1,7 +1,6 @@
 {
  "recordings": [
   {
-   "src": "0001/Posture_off.mat",
    "stem": "sub-0001_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 29,
@@ -45,7 +44,6 @@
    "son_channels": 32
   },
   {
-   "src": "0001/Posture_on.mat",
    "stem": "sub-0001_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 27,
@@ -87,7 +85,6 @@
    "son_channels": 29
   },
   {
-   "src": "0003/Posture_off.mat",
    "stem": "sub-0003_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 18,
@@ -120,7 +117,6 @@
    "son_channels": 19
   },
   {
-   "src": "0003/Posture_on.mat",
    "stem": "sub-0003_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 18,
@@ -153,7 +149,6 @@
    "son_channels": 19
   },
   {
-   "src": "0004/Posture_off.mat",
    "stem": "sub-0004_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 30,
@@ -198,7 +193,6 @@
    "son_channels": 33
   },
   {
-   "src": "0004/Posture_on.mat",
    "stem": "sub-0004_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 30,
@@ -243,7 +237,6 @@
    "son_channels": 32
   },
   {
-   "src": "0005/Posture_off.mat",
    "stem": "sub-0005_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 28,
@@ -286,7 +279,6 @@
    "son_channels": 29
   },
   {
-   "src": "0005/Posture_on.mat",
    "stem": "sub-0005_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 28,
@@ -329,7 +321,6 @@
    "son_channels": 29
   },
   {
-   "src": "0006/Posture_off.mat",
    "stem": "sub-0006_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 22,
@@ -366,7 +357,6 @@
    "son_channels": 25
   },
   {
-   "src": "0006/Posture_on.mat",
    "stem": "sub-0006_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 22,
@@ -403,7 +393,6 @@
    "son_channels": 24
   },
   {
-   "src": "0007/Posture_off.mat",
    "stem": "sub-0007_task-posture_acq-dbsoff",
    "sfreq": 4096.0,
    "n_ch": 40,
@@ -458,7 +447,6 @@
    "son_channels": 42
   },
   {
-   "src": "0007/Posture_on.mat",
    "stem": "sub-0007_task-posture_acq-dbson",
    "sfreq": 4096.0,
    "n_ch": 40,
@@ -513,7 +501,6 @@
    "son_channels": 42
   },
   {
-   "src": "0009/Posture_off.mat",
    "stem": "sub-0009_task-posture_acq-dbsoff",
    "sfreq": 4096.0,
    "n_ch": 38,
@@ -566,7 +553,6 @@
    "son_channels": 40
   },
   {
-   "src": "0009/Posture_on.mat",
    "stem": "sub-0009_task-posture_acq-dbson",
    "sfreq": 4096.0,
    "n_ch": 30,
@@ -611,7 +597,6 @@
    "son_channels": 32
   },
   {
-   "src": "0011/Posture_off.mat",
    "stem": "sub-0011_task-posture_acq-dbsoff",
    "sfreq": 4096.0,
    "n_ch": 39,
@@ -665,7 +650,6 @@
    "son_channels": 41
   },
   {
-   "src": "0011/Posture_on.mat",
    "stem": "sub-0011_task-posture_acq-dbson",
    "sfreq": 4096.0,
    "n_ch": 33,
@@ -713,7 +697,6 @@
    "son_channels": 35
   },
   {
-   "src": "0012/Posture_off.mat",
    "stem": "sub-0012_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 26,
@@ -754,7 +737,6 @@
    "son_channels": 28
   },
   {
-   "src": "0012/Posture_on.mat",
    "stem": "sub-0012_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 26,
@@ -795,7 +777,6 @@
    "son_channels": 27
   },
   {
-   "src": "0013/Posture_off.mat",
    "stem": "sub-0013_task-posture_acq-dbsoff",
    "sfreq": 4096.0,
    "n_ch": 42,
@@ -852,7 +833,6 @@
    "son_channels": 44
   },
   {
-   "src": "0013/Posture_on.mat",
    "stem": "sub-0013_task-posture_acq-dbson",
    "sfreq": 4096.0,
    "n_ch": 42,
@@ -909,7 +889,6 @@
    "son_channels": 44
   },
   {
-   "src": "0014/Posture_off.mat",
    "stem": "sub-0014_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 28,
@@ -952,7 +931,6 @@
    "son_channels": 31
   },
   {
-   "src": "0014/Posture_on.mat",
    "stem": "sub-0014_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 28,
@@ -995,7 +973,6 @@
    "son_channels": 30
   },
   {
-   "src": "0015/Posture_off.mat",
    "stem": "sub-0015_task-posture_acq-dbsoff",
    "sfreq": 2048.0,
    "n_ch": 20,
@@ -1030,7 +1007,6 @@
    "son_channels": 23
   },
   {
-   "src": "0015/Posture_on.mat",
    "stem": "sub-0015_task-posture_acq-dbson",
    "sfreq": 2048.0,
    "n_ch": 20,
@@ -1064,128 +1040,5 @@
    },
    "son_channels": 22
   }
- ],
- "smr_scan_bad": {},
- "smr_scan": {
-  "0001/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 179420
-  },
-  "0001/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 228103
-  },
-  "0003/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 197489
-  },
-  "0003/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 167936
-  },
-  "0004/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 176336
-  },
-  "0004/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 474105
-  },
-  "0005/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 205812
-  },
-  "0005/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 225661
-  },
-  "0006/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 143413
-  },
-  "0006/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 139797
-  },
-  "0007/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 319797
-  },
-  "0007/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 625579
-  },
-  "0009/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 116802
-  },
-  "0009/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 135915
-  },
-  "0011/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 31791
-  },
-  "0011/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 48518
-  },
-  "0012/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 64237
-  },
-  "0012/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 88643
-  },
-  "0013/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 575775
-  },
-  "0013/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 478804
-  },
-  "0014/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 72692
-  },
-  "0014/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 75362
-  },
-  "0015/Posture_off.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 122784
-  },
-  "0015/Posture_on.smr": {
-   "dates": [],
-   "codes": [],
-   "n_strings": 84773
-  }
- }
+ ]
 }

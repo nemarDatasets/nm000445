@@ -21,8 +21,7 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.60964/bndu-kshc-a492",
     "https://data.mrc.ox.ac.uk/data-set/bilateral-recordings-eegs-lfps-and-tremor-people-essential-tremor-under-dbs-and-dbs",
-    "https://doi.org/10.1093/brain/awae387",
-    "https://doi.org/10.1002/mds.28513"
+    "https://doi.org/10.1093/brain/awae387"
   ],
   "Keywords": [
     "essential tremor",
@@ -38,7 +37,7 @@
   "GeneratedBy": [
     {
       "Name": "b3w12_convert_etb.py",
-      "Description": "Repackaging of the authors' raw .mat exports of the Spike2 recordings to BrainVision float32 with unchanged values; markers to events.tsv. Code in code/."
+      "Description": "Converted the raw Spike2 MATLAB exports to BrainVision float32 and wrote marker and posture-block events to BIDS tables."
     }
   ],
   "SourceDatasets": [
@@ -48,5 +47,5 @@
       "Version": "2025"
     }
   ],
-  "Version": "1.0.6"
+  "Version": "1.0.7"
 }

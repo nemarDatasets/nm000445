@@ -53,11 +53,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1002/mds.28513",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/nm000445",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -66,11 +61,6 @@
       "identifier": "https://nemar.org/dataset/nm000445",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5287/bodleian:zvnyvrw7r",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -99,7 +89,7 @@
     "ieeg"
   ],
   "sizes": [
-    "3.14 GB (49 files)"
+    "24 continuous recordings (2.92 hours)"
   ],
   "formats": [
     ".eeg",
