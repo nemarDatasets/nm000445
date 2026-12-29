@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions",
-  "description": "Bilateral recordings of thalamic local field potentials from deep brain stimulation (DBS) electrodes, scalp EEG, EMG and hand accelerometry in 12 people with essential tremor. Participants alternated seated rest with a posture-holding task that provokes tremor, with DBS off and with continuous DBS on. The dataset totals 24 continuous recordings (about 2.9 hours) and supports study of cortico-thalamic tremor circuits and the effects of DBS.",
-  "methods_description": "Thalamic LFPs were recorded from DBS electrodes together with scalp EEG, EMG and hand accelerometry, using TMS International Porti (2048 Hz) and Saga (4096 Hz) amplifiers. Participants alternated seated rest with holding both arms raised with elbows flexed to provoke tremor, once with DBS off and once with continuous DBS on. Posture block markers were exported from Spike2 and converted to BrainVision format without filtering or resampling.",
+  "description": "Raw BIDS iEEG conversion of 24 continuous recordings from 12 people with essential tremor treated with thalamic deep brain stimulation (2.92 hours in total). Bilateral thalamic local field potentials, scalp EEG, EMG and hand accelerometry were recorded while participants alternated seated rest with a posture task (arms raised, elbows flexed) that provokes tremor. Each participant performed the task with stimulation off and with continuous stimulation on, which allows study of cortico-thalamic tremor circuits and the effects of stimulation.",
+  "methods_description": "Bilateral thalamic LFPs from externalized DBS leads, scalp EEG, EMG and hand accelerometry were recorded with TMS International Porti (2048 Hz, 16 recordings) or Saga (4096 Hz, 8 recordings) amplifiers. Participants alternated seated rest with a posture-holding task, once with DBS off and once with continuous DBS on. Spike2 markers denote the start and end of posture blocks. Raw signals were converted to BrainVision float32 without filtering, resampling or re-referencing.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,9 @@
   },
   "keywords": [
     {
-      "term": "essential tremor"
+      "term": "Essential Tremor",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -35,10 +37,10 @@
       "term": "EEG"
     },
     {
-      "term": "tremor"
+      "term": "accelerometry"
     },
     {
-      "term": "accelerometer"
+      "term": "cortico-thalamic circuits"
     }
   ],
   "related_identifiers": [
@@ -102,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7cd43fc673bdf8edcd9e507f7da674480d4593c71522c52aaf6d43c994837bf0"
+  "source_hash": "5245ef7185d805593ce321ce81cf87abc0a0951826a9e3238e87a4141273e678"
 }
