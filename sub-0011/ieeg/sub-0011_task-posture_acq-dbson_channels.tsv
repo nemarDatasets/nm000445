@@ -8,7 +8,7 @@ P7	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P7
 P3	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P3
 Pz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Pz
 P4	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P4
-P8	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position P8
+P8	EEG	µV	n/a	n/a	4096.0	n/a	n/a	bad	flat (99.7% of the values are 0)	scalp EEG, 10-20 position P8
 O1	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position O1
 Oz	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position Oz
 O2	EEG	µV	n/a	n/a	4096.0	n/a	n/a	good	n/a	scalp EEG, 10-20 position O2

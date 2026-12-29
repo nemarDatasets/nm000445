@@ -10,7 +10,9 @@ The archive and this conversion use the [Creative Commons Attribution-ShareAlike
 
 ## Scope and conversion
 
-The study enrolled 15 people. The archive README says the authors shared raw data for 12 and withheld raw recordings for three for ethical reasons. This conversion covers all 12 with shared raw data. Participant labels apply within this dataset. The paper reports overlap with earlier research, so avoid assuming cohorts are independent when pooling data.
+The study enrolled 15 people. The archive README says the authors shared raw data for 12 and withheld raw recordings for three for ethical reasons. This conversion covers all 12 with shared raw data. Participant labels apply within this dataset.
+
+**Overlap with nm001513.** Eight of the 12 participants are also in the public NEMAR dataset nm001513, *Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks*, and make up all of its eight participants. They are `sub-0001`, `sub-0003`, `sub-0004`, `sub-0005`, `sub-0006`, `sub-0012`, `sub-0014` and `sub-0015` here. Fifteen of the 24 recordings hold the same thalamic signals as posture recordings there: both conditions of these participants, except stimulation off of `sub-0001`. nm001513 has the authors' filtered signals only. This dataset has the raw signals with EEG, EMG and accelerometry. Do not treat the two datasets as independent when pooling data.
 
 | Oxford source | BIDS representation |
 | --- | --- |
@@ -29,7 +31,7 @@ The root participant table and dictionary describe the cohort. Each `sub-<label>
 
 The study recorded bilateral thalamic local field potentials (DBS), scalp EEG, EMG and hand accelerometry. TMS International Porti recordings retain the acquisition rate of 2048 Hz (16 recordings), and Saga recordings retain 4096 Hz (8 recordings). The paper describes differential bipolar recording with Porti and monopolar recording against a common reference with Saga. The reference for individual single-contact Porti channels is unspecified. Electrode tables give hemisphere and study target. Coordinates are unavailable.
 
-Four participants have different channel sets across conditions. Check channel names and case before pairing them. The channel tables mark all-zero channels as bad. Auxiliary channels include force and stimulation-control signals. The `Acl*` and `Acr*` channels (MISC) measure left and right hand accelerometer output in µV. Converting those voltages to acceleration would require sensor sensitivity. Four recordings have a separate REF channel. The miscellaneous count covers only MISC rows.
+Four participants have different channel sets across conditions. Check channel names and case before pairing them. The channel tables mark all-zero channels as bad, and also `P8` in the stimulation-on recording of `sub-0011`, which is zero in 99.7% of its samples. Auxiliary channels include force and stimulation-control signals. The `Acl*` and `Acr*` channels (MISC) measure left and right hand accelerometer output in µV. Converting those voltages to acceleration would require sensor sensitivity. Four recordings have a separate REF channel. The miscellaneous count covers only MISC rows.
 
 The event tables retain Spike2 marker values. According to the archive README, 2 starts a posture block and 3 ends it. The tables contain 654 recorded markers and 200 derived intervals. A 2 followed directly by a 3 defines a derived `posture_hold` interval. Codes 0 and 1 have no documented meaning. The BrainVision marker files mark the start of each recording without a timestamp.
 

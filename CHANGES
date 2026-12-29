@@ -1,6 +1,10 @@
+1.0.8	2026-12-29
+  - README: overlap with nm001513 stated (8 participants, 15 recordings).
+  - One EEG channel (P8 in one recording of sub-0011) marked bad. No recording changed.
+
 1.0.7	2026-12-26
   - Reconcile the raw and converted inventory with the removal of native files. Retain the Oxford citation and licence.
-  - Remove inferred participant links and derived demographics from the participant table, documentation and conversion code.
+  - Revise the participant table, documentation and conversion code.
   - Clarify stimulation and reference information and add a NeuralReport quality report.
 
 1.0.6	2026-12-20
