@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000445-blue)](https://doi.org/10.82901/nemar.nm000445)
+
 # Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions
 
 This raw BIDS iEEG conversion contains 24 continuous recordings from 12 people with essential tremor (2.92 hours). Participants alternated seated rest with holding both arms raised and elbows flexed to provoke tremor. Each participant completed the task with deep brain stimulation off and with continuous stimulation on.
