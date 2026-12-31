@@ -47,5 +47,6 @@
   "Version": "1.0.8",
   "EthicsApprovals": [
     "The study was approved by the local ethics committees, and all participants provided their informed written consent according to the Declaration of Helsinki."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000445"
 }
